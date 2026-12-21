@@ -1,0 +1,6 @@
+V1
+E,Camera,C001,Canon R6,5,2
+E,Projector,P001,Epson EB-X06,3,0
+E,Laptop,L001,ThinkPad X1,4,0
+L,1001,C001,张三,2,1,8,-1
+L,1002,P001,李四,1,2,5,4

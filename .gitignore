@@ -1,0 +1,22 @@
+# Local saves may contain borrower names. Only ship the sample.
+/data/*
+!/data/sample.txt
+
+# Build products
+/build/
+/desk
+/t1
+/t3
+/t4
+*.o
+*.d
+*.dSYM/
+*.exe
+*.out
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
