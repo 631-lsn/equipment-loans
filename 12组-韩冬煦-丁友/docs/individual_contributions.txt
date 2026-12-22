@@ -1,0 +1,20 @@
+
+You Ding
+class EquipmentItem:
+    keep id, name, stock, total private
+    borrow(quantity):
+        if quantity <= 0 or quantity > stock: reject
+        otherwise subtract quantity from stock
+    return(quantity):
+        if quantity <= 0 or stock + quantity > total: reject
+        otherwise add quantity to stock
+
+
+Dongxu Han
+class EquipmentInventory:
+    keep a list of EquipmentItem
+    findItem(id): search the list and return the matching item
+    save: write each item's id, name, stock and total to a text file
+    load: read the file, rebuild the list, and restore borrowed amount
+    menu: repeatedly read a choice; exit on 0, otherwise use switch to select the operation
+
